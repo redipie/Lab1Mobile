@@ -1,3 +1,9 @@
 <resources>
-    <string name="app_name">Lab_1_Mobile</string>
+    <string name="app_name">Business Card</string>
+
+    <string name="name">Dushkin Vladimir</string>
+    <string name="group">Developer</string>
+    <string name="phone">+7 922 692 34 32</string>
+    <string name="telegram">@redipie</string>
+    <string name="email">vovady-2004@yandex.ru</string>
 </resources>
